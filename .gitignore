@@ -1,14 +1,25 @@
-# Игнорировать временные файлы
+# Временные файлы
 *.tmp
 *.log
 ~*
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Игнорировать приватные ключи (если есть)
+# Приватные ключи и сертификаты
 *.key
 *.pem
+*.crt
 ssh-key-*
 
-# Игнорировать системные файлы
-desktop.ini
+# Конфигурации с чувствительными данными
+configs/client/*.ovpn
+!configs/client/client1.ovpn
+
+# Резервные копии
+backups/*
+!backups/.gitkeep
+
+# Логи
+logs/
+*.log
