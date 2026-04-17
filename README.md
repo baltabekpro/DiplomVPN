@@ -64,9 +64,21 @@
 
 ## 🚀 Быстрый старт
 
-1. Ознакомьтесь с [архитектурой системы](docs/architecture/ARCHITECTURE.md)
-2. Следуйте [руководству по развертыванию](docs/guides/DEPLOYMENT_GUIDE.md)
-3. Настройте клиентов согласно [инструкции](docs/guides/CLIENT_SETUP_SUMMARY.md)
+### Подключение к VPN
+
+1. Получите персональный файл `.ovpn` из папки [configs/client/](configs/client/)
+   - `client1.ovpn` - тестовый клиент
+   - `ivanov_a.ovpn` - для Иванова А.
+   - `oralbayev_b.ovpn` - для Оралбаева Б.
+
+2. Установите OpenVPN клиент:
+   - **Windows:** [OpenVPN GUI](https://openvpn.net/community-downloads/)
+   - **macOS:** [Tunnelblick](https://tunnelblick.net/)
+   - **Linux:** `sudo apt install openvpn`
+
+3. Импортируйте конфигурацию и подключитесь
+
+Подробная инструкция: [Руководство по подключению](docs/guides/CLIENT_CONNECTION_GUIDE.md)
 
 ## 🛠️ Технологии
 
@@ -87,7 +99,10 @@
 
 Для удобной навигации по документации см. [docs/NAVIGATION.md](docs/NAVIGATION.md)
 
-Основные документы:
+### Для пользователей VPN:
+- [Руководство по подключению](docs/guides/CLIENT_CONNECTION_GUIDE.md) - как подключиться к VPN
+
+### Для администраторов:
 - [Архитектура системы](docs/architecture/ARCHITECTURE.md) - детальное описание компонентов
 - [Руководство по развертыванию](docs/guides/DEPLOYMENT_GUIDE.md) - пошаговая инструкция
 - [Настройка OpenVPN сервера](docs/guides/OPENVPN_SERVER_SETUP.md) - полное руководство по OpenVPN

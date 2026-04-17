@@ -2,83 +2,119 @@
 
 Этот файл поможет быстро найти нужную информацию в проекте.
 
+---
+
 ## 🚀 Начало работы
 
 Если вы только начинаете работу с проектом:
 
 1. [README.md](../README.md) - общее описание проекта
 2. [SERVER_STATUS_REPORT.md](SERVER_STATUS_REPORT.md) - текущее состояние сервера
-3. [PLAN.md](PLAN.md) - план проекта
-4. [architecture/ARCHITECTURE.md](architecture/ARCHITECTURE.md) - архитектура системы
-5. [guides/DEPLOYMENT_GUIDE.md](guides/DEPLOYMENT_GUIDE.md) - пошаговое развертывание
+3. [architecture/ARCHITECTURE.md](architecture/ARCHITECTURE.md) - архитектура системы
 
-## 📚 Руководства по установке и настройке
+---
 
-### Серверная часть
-- [guides/INSTALLATION.md](guides/INSTALLATION.md) - установка компонентов
-- [guides/VERIFIED_DEPLOYMENT.md](guides/VERIFIED_DEPLOYMENT.md) - проверенное развертывание
-- [guides/DEPLOYMENT_GUIDE.md](guides/DEPLOYMENT_GUIDE.md) - полное руководство по развертыванию
-- [guides/OPENVPN_SERVER_SETUP.md](guides/OPENVPN_SERVER_SETUP.md) - настройка OpenVPN сервера
-- [OPENVPN_QUICK_REFERENCE.md](OPENVPN_QUICK_REFERENCE.md) - краткая справка по OpenVPN
+## 👥 Для пользователей VPN
 
-### Клиентская часть
-- [guides/QUICKSTART_CLIENT_SETUP.md](guides/QUICKSTART_CLIENT_SETUP.md) - быстрая настройка
-- [guides/CLIENT_SETUP_SUMMARY.md](guides/CLIENT_SETUP_SUMMARY.md) - сводка по настройке клиентов
-- [guides/VPN_WINDOWS_CLIENT_SETUP.md](guides/VPN_WINDOWS_CLIENT_SETUP.md) - VPN на Windows
+### Подключение к VPN
+- [guides/CLIENT_CONNECTION_GUIDE.md](guides/CLIENT_CONNECTION_GUIDE.md) - **Полное руководство по подключению**
+  - Инструкции для Windows, Linux, macOS, Android, iOS
+  - Решение проблем
+  - Проверка подключения
 
-### Удаленный доступ (RDP)
-- [guides/QUICK_RDP_GUIDE.md](guides/QUICK_RDP_GUIDE.md) - быстрое руководство
-- [guides/WINDOWS_RDP_SETUP.md](guides/WINDOWS_RDP_SETUP.md) - настройка RDP на Windows
-- [guides/XRDP_SETUP_GUIDE.md](guides/XRDP_SETUP_GUIDE.md) - настройка XRDP
+### Файлы конфигурации
+- `configs/client/client1.ovpn` - тестовый клиент
+- `configs/client/ivanov_a.ovpn` - для Иванова А.
+- `configs/client/oralbayev_b.ovpn` - для Оралбаева Б.
 
-## 🔧 Администрирование
+---
 
-- [guides/ADMIN_CLIENT_MANAGEMENT.md](guides/ADMIN_CLIENT_MANAGEMENT.md) - управление клиентами
-- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) - решение проблем
-- [TESTING.md](TESTING.md) - тестирование системы
+## 🔧 Для администраторов
 
-## 📖 Примеры и справочники
+### Развертывание и настройка
+- [guides/DEPLOYMENT_GUIDE.md](guides/DEPLOYMENT_GUIDE.md) - **Пошаговое развертывание системы**
+- [guides/OPENVPN_SERVER_SETUP.md](guides/OPENVPN_SERVER_SETUP.md) - **Полное руководство по OpenVPN**
+- [OPENVPN_QUICK_REFERENCE.md](OPENVPN_QUICK_REFERENCE.md) - Быстрая справка по командам
 
-- [examples/CONFIGURATION_EXAMPLES.md](examples/CONFIGURATION_EXAMPLES.md) - примеры конфигураций
-- [examples/EXAMPLE_CLIENT_CREATION.md](examples/EXAMPLE_CLIENT_CREATION.md) - создание клиента
-- [QUICKREF.md](QUICKREF.md) - быстрая справка по командам
+### Управление
+- [guides/ADMIN_CLIENT_MANAGEMENT.md](guides/ADMIN_CLIENT_MANAGEMENT.md) - Управление клиентами VPN
+- [SERVER_STATUS_REPORT.md](SERVER_STATUS_REPORT.md) - Отчет о состоянии сервера
+- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) - Решение проблем
 
-## 📊 Итоги и структура
+### Архитектура и примеры
+- [architecture/ARCHITECTURE.md](architecture/ARCHITECTURE.md) - Архитектура системы
+- [examples/CONFIGURATION_EXAMPLES.md](examples/CONFIGURATION_EXAMPLES.md) - Примеры конфигураций
+- [examples/EXAMPLE_CLIENT_CREATION.md](examples/EXAMPLE_CLIENT_CREATION.md) - Пример создания клиента
 
-- [SERVER_STATUS_REPORT.md](SERVER_STATUS_REPORT.md) - отчет о состоянии сервера
-- [FINAL_SUMMARY.md](FINAL_SUMMARY.md) - итоговая сводка проекта
-- [CLEANUP_SUMMARY.md](CLEANUP_SUMMARY.md) - очистка и обслуживание
-- [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md) - структура проекта
-- [SUMMARY.txt](SUMMARY.txt) - краткая сводка
-- [INDEX.md](INDEX.md) - индекс документации
+### Тестирование
+- [TESTING.md](TESTING.md) - Тестирование системы
+
+---
+
+## 📊 Отчеты и итоги
+
+- [FINAL_SUMMARY.md](FINAL_SUMMARY.md) - Итоговая сводка проекта
+- [OPENVPN_SETUP_SUMMARY.md](OPENVPN_SETUP_SUMMARY.md) - Отчет о настройке OpenVPN
+- [ROLLBACK_SUMMARY.md](ROLLBACK_SUMMARY.md) - Отчет об откате изменений
+- [CLEANUP_SUMMARY.md](CLEANUP_SUMMARY.md) - Очистка и обслуживание
+
+---
 
 ## 🛠️ Скрипты
 
 ### Firewall
-- `scripts/firewall/firewall-basic-setup.sh` - базовая настройка
-- `scripts/firewall/check-firewall-status.sh` - проверка статуса
-- `scripts/firewall/backup-firewall-config.sh` - резервное копирование
+- `scripts/firewall/firewall-basic-setup.sh` - Базовая настройка firewall
+- `scripts/firewall/check-firewall-status.sh` - Проверка статуса
+- `scripts/firewall/backup-firewall-config.sh` - Резервное копирование
 
 ### OpenVPN
-- `scripts/openvpn/create-vpn-client.sh` - создание одного клиента
-- `scripts/openvpn/create-multiple-clients.sh` - создание нескольких клиентов
+- `scripts/openvpn/create-vpn-client.sh` - Создание VPN клиента
+- `scripts/openvpn/create-multiple-clients.sh` - Создание нескольких клиентов
 
 ### PowerShell (Windows)
-- `scripts/setup-rdp.ps1` - настройка RDP
-- `scripts/RDP_SETUP_COMMANDS.ps1` - команды RDP
-- `scripts/upload-to-github.ps1` - загрузка на GitHub
+- `scripts/setup-rdp.ps1` - Настройка RDP
+- `scripts/RDP_SETUP_COMMANDS.ps1` - Команды RDP
+- `scripts/upload-to-github.ps1` - Загрузка на GitHub
 
-## 📁 Конфигурации
+---
 
-Клиентские конфигурации VPN находятся в `configs/client/`:
-- `client1.ovpn` - пример конфигурации
-- `ivanov_a.ovpn` - конфигурация для Иванова
-- `oralbayev_b.ovpn` - конфигурация для Оралбаева
+## 📁 Структура проекта
 
-## 📸 Скриншоты
+```
+DiplomVPN/
+├── docs/                          # Документация
+│   ├── architecture/              # Архитектура
+│   ├── guides/                    # Руководства
+│   ├── examples/                  # Примеры
+│   └── [отчеты и справки]
+├── scripts/                       # Скрипты
+│   ├── firewall/                  # Firewall скрипты
+│   └── openvpn/                   # OpenVPN скрипты
+├── configs/                       # Конфигурации
+│   └── client/                    # Клиентские .ovpn файлы
+├── screenshots/                   # Скриншоты (34 файла)
+└── backups/                       # Резервные копии
+```
 
-Все скриншоты для документации находятся в папке `screenshots/` (34 файла)
+---
 
-## 💾 Резервные копии
+## 🔍 Быстрый поиск
 
-Резервные копии конфигураций сохраняются в папке `backups/`
+### Нужно подключиться к VPN?
+→ [guides/CLIENT_CONNECTION_GUIDE.md](guides/CLIENT_CONNECTION_GUIDE.md)
+
+### Нужно настроить сервер?
+→ [guides/OPENVPN_SERVER_SETUP.md](guides/OPENVPN_SERVER_SETUP.md)
+
+### Нужно добавить пользователя?
+→ [guides/ADMIN_CLIENT_MANAGEMENT.md](guides/ADMIN_CLIENT_MANAGEMENT.md)
+
+### Проблемы с подключением?
+→ [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
+
+### Нужны команды?
+→ [OPENVPN_QUICK_REFERENCE.md](OPENVPN_QUICK_REFERENCE.md)
+
+---
+
+**Последнее обновление:** 11 апреля 2026
